@@ -1,0 +1,3 @@
+# Agents
+
+This repository contains information and resources about agents in artificial intelligence and software systems. Agents are autonomous entities that perceive their environment and take actions to achieve specific goals. They can be simple or complex, reactive or deliberative, and are used in various applications including robotics, virtual assistants, and automated decision-making systems.
